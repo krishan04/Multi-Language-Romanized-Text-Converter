@@ -199,8 +199,8 @@ h2.text-2xl.font-semibold {
   top: 32px;
 }
 
-/* LiveGrid · 2026-12-18 13:52 · move p "Your translations will appear " by -112, 32 */
+/* LiveGrid · 2026-12-18 13:52 · move p "Your translations will appear " by 0, -16 */
 p.text-gray-400.text-sm:nth-of-type(2) {
   left: 0px;
-  top: -16px;
+  top: -32px;
 }
