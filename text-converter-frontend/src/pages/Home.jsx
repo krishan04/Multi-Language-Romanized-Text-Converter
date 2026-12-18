@@ -41,7 +41,7 @@ export default function Home() {
         {/* History Section */}
         <div className="mb-6">
           <h2 className="text-2xl font-semibold text-gray-200 mb-2">
-            Translation History
+            Translation testing Live grid
           </h2>
           <p className="text-sm text-gray-500 mb-4">
             Showing last 10 translations
