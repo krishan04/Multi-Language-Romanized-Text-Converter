@@ -172,9 +172,8 @@ form:hover, .history-container:hover {
   }
 }
 
-/* LiveGrid · 2026-12-18 13:44 · move h1 "Multi-Language Translator" by 80, 0 */
+/* LiveGrid · 2026-12-18 13:44 · move h1 "Multi-Language Translator" by -80, 0 */
 h1.text-4xl.md\:text-5xl {
-  position: relative;
-  left: 80px;
+  left: 0px;
   top: 0px;
 }
