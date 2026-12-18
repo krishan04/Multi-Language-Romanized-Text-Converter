@@ -197,3 +197,10 @@ p.text-sm.text-gray-500 {
   left: 0px;
   top: 16px;
 }
+
+/* LiveGrid · 2026-12-18 13:46 · move h2 "Translation History" by 0, 32 */
+h2.text-2xl.font-semibold {
+  position: relative;
+  left: 0px;
+  top: 32px;
+}
