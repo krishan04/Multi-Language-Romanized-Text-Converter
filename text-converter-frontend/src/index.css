@@ -178,8 +178,8 @@ h1.text-4xl.md\:text-5xl {
   top: 0px;
 }
 
-/* LiveGrid · 2026-12-18 13:46 · move p "Your translations will appear " by -160, 16 */
+/* LiveGrid · 2026-12-18 13:46 · move p "Your translations will appear " by 16, 0 */
 p.text-gray-400.text-sm:nth-of-type(2) {
-  left: -16px;
+  left: 0px;
   top: 16px;
 }
