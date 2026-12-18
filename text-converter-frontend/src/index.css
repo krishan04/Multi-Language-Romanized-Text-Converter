@@ -171,3 +171,36 @@ form:hover, .history-container:hover {
     padding: 15px;
   }
 }
+
+/* LiveGrid · 2026-12-18 13:44 · move h1 "Multi-Language Translator" by -80, 0 */
+h1.text-4xl.md\:text-5xl {
+  left: 0px;
+  top: 0px;
+}
+
+/* LiveGrid · 2026-12-18 13:46 · move p "No translation history yet" by 0, -16 */
+p.text-gray-500.text-lg:nth-of-type(1) {
+  position: relative;
+  left: 0px;
+  top: -16px;
+}
+
+/* LiveGrid · 2026-12-18 13:46 · move p "Your translations will appear " by 0, -16 */
+p.text-gray-400.text-sm:nth-of-type(2) {
+  left: 0px;
+  top: -32px;
+}
+
+/* LiveGrid · 2026-12-18 13:46 · move p "Showing last 10 translations" by 0, 16 */
+p.text-sm.text-gray-500 {
+  position: relative;
+  left: 0px;
+  top: 16px;
+}
+
+/* LiveGrid · 2026-12-18 13:46 · move h2 "Translation History" by 0, 32 */
+h2.text-2xl.font-semibold {
+  position: relative;
+  left: 0px;
+  top: 32px;
+}
