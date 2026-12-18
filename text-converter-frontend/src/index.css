@@ -190,3 +190,10 @@ p.text-gray-400.text-sm:nth-of-type(2) {
   left: 0px;
   top: -32px;
 }
+
+/* LiveGrid · 2026-12-18 13:46 · move p "Showing last 10 translations" by 0, 16 */
+p.text-sm.text-gray-500 {
+  position: relative;
+  left: 0px;
+  top: 16px;
+}
