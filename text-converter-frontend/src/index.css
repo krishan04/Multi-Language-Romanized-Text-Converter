@@ -177,3 +177,10 @@ h1.text-4xl.md\:text-5xl {
   left: 0px;
   top: 0px;
 }
+
+/* LiveGrid · 2026-12-18 13:45 · move p "Your translations will appear " by 192, -48 */
+p.text-gray-400.text-sm:nth-of-type(2) {
+  position: relative;
+  left: 192px;
+  top: -48px;
+}
