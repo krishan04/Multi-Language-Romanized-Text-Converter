@@ -58,7 +58,7 @@ export default function HistoryList() {
       <div className="bg-white rounded-2xl shadow-xl p-12 text-center border border-gray-100">
         <History className="w-16 h-16 text-gray-300 mx-auto mb-4" />
         <p className="text-gray-500 text-lg">No translation history yet</p>
-        <p className="text-gray-400 text-sm mt-2">Your translations will appear here</p>
+        <p className="text-gray-400 text-sm mt-2">Your translations will appear hewe</p>
       </div>
     );
   }
