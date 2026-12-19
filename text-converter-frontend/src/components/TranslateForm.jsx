@@ -52,17 +52,32 @@ return (
     />
 
     <div className="flex flex-col md:flex-row gap-4 mb-4">
-      <input
-        type="file"
-        accept=".txt,.pdf,.png,.jpg,.jpeg"
-        onChange={(e) => setFile(e.target.files[0])}
-        className="block w-full text-sm text-gray-600
-          file:mr-4 file:py-2 file:px-4
-          file:rounded-lg file:border-0
-          file:text-sm file:font-semibold
-          file:bg-blue-50 file:text-blue-700
-          hover:file:bg-blue-100"
-      />
+      <div className="w-full flex flex-col gap-2">
+        <input
+          type="file"
+          accept=".txt,.pdf,.png,.jpg,.jpeg"
+          onChange={(e) => setFile(e.target.files[0])}
+          className="block w-full text-sm text-gray-600
+            file:mr-4 file:py-2 file:px-4
+            file:rounded-lg file:border-0
+            file:text-sm file:font-semibold
+            file:bg-blue-50 file:text-blue-700
+            hover:file:bg-blue-100"
+        />
+        <button
+          type="button"
+          onClick={() => {
+            if (file) {
+              alert(`Action triggered for file: ${file.name}`);
+            } else {
+              alert("Please select a file first or click browse.");
+            }
+          }}
+          className="self-start px-4 py-2 text-xs font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 rounded-lg transition-colors border border-blue-200 shadow-sm"
+        >
+          📂 File Action / Process File
+        </button>
+      </div>
 
       <select
         value={language}
