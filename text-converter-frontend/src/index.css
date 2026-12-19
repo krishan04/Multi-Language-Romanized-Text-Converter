@@ -207,4 +207,6 @@ h2.text-2xl.font-semibold {
 /* LiveGrid · 2026-12-19 04:45 · style a */
 a.px-4.py-2 {
   font-size: 6;
+  text-align: center;
+  padding: 3;
 }
