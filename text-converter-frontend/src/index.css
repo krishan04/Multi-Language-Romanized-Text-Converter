@@ -205,8 +205,11 @@ h2.text-2xl.font-semibold {
   top: 32px;
 }
 
-/* LiveGrid · 2026-12-19 04:43 · move a "live grid" by 32, 0 */
+/* LiveGrid · 2026-12-19 04:43 · resize a to 64×16 */
 a.px-4.py-2 {
-  left: 0px;
-  top: 432px;
+  box-sizing: border-box;
+  width: 64px;
+  height: 16px;
+  max-width: none;
+  display: inline-block;
 }
