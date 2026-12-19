@@ -9,6 +9,15 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gray-900 text-white py-10 px-4">
       <div className="max-w-4xl mx-auto">
+        <div className="flex justify-end mb-4">
+          <a
+            href="/testing"
+            style={{ backgroundColor: "#0c0e0f", borderRadius: "10px" }}
+            className="px-4 py-2 text-sm font-medium text-gray-200 hover:text-white border border-gray-700 transition-colors shadow-sm inline-flex items-center"
+          >
+            live grid
+          </a>
+        </div>
 
         {/* Header */}
         <div className="text-center mb-12">
