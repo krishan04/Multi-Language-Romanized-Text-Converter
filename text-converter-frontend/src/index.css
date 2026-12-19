@@ -205,9 +205,8 @@ h2.text-2xl.font-semibold {
   top: 32px;
 }
 
-/* LiveGrid · 2026-12-19 04:43 · move a "live grid" by 48, 80 */
+/* LiveGrid · 2026-12-19 04:43 · move a "live grid" by 16, 352 */
 a.px-4.py-2 {
-  position: relative;
-  left: 48px;
-  top: 80px;
+  left: 64px;
+  top: 432px;
 }
